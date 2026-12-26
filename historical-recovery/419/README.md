@@ -9,7 +9,7 @@ Recovered on 14 November 2026 for [Story #419](https://github.com/swccg-guild/wo
 - `transition-content/`: additional unique content from the through-V18 mixed transition pack, stored by SHA-256. `metadata/large-v18-path-to-content.json` reconstructs all 1,111 package Virtual-image paths using these files or the identical V17 bytes. Root and nested revolution paths remain separate.
 - `revolution-thumbnails/`: additional small representations from the Reflections IV/Revolution update. Its large faces duplicate V18 content; `metadata/revolution-path-to-content.json` reconstructs all 486 Virtual-image paths.
 - `vkit-legacy/`: 857 PNG source assets from ledwards/swccgvkit-legacy, fixed commit b91efe46d4603d36ab975f4f2346059b4de17dd3. These are predominantly slip overlays/partial faces, sometimes with blank art masks. There are 838 distinct PNG hashes. Original-numbered folders, Virtual6.2 and Virtual18 remain separate; source labels do not certify era. Application configs and SVN duplicate files are not republished.
-- `archive-2007/`: seven full-card GIFs retrieved from 2007 Wayback captures. Each payload's SHA-1 matches the archive CDX digest, with a separately recorded SHA-256.
+- `archive-2007/`: 34 full-card GIFs retrieved from 2007 Wayback captures (seven on 14 November 2026, the last 27 on 26 December 2026). Each payload's SHA-1 matches the archive CDX digest, with a separately recorded SHA-256.
 - `reports/`: primary-source excerpts and three search reports. Contact addresses have been removed from historical excerpts; image originals remain byte-identical.
 
 ## Provenance and use
@@ -26,9 +26,9 @@ The historical Holotable Updates page explicitly documents preliminary text, a w
 
 ## Archive reconciliation and remaining limits
 
-454 distinct old PC Original Virtual GIF URLs were indexed from 2007 captures. Seven replay payloads were downloaded and digest-verified. Independently comparing the saved assets' SHA-1 against the CDX digests identifies matching bytes for **427 of the 454 indexed faces** (425 already in the distributions plus two different recovered archive faces). This is a digest-backed recovery of historical content, **not** a claim that 427 Wayback replays were fetched or that each is new to the wiki. The remaining 27 distinct indexed payloads have no exact match in this collection and remain research targets. `archive-digest-reconciliation.json` records the distinction.
+454 distinct old PC Original Virtual GIF URLs were indexed from 2007 captures. Saved bytes now match the CDX digest of **all 454**: 420 are byte-identical to files in the recovered distributions, and 34 were downloaded from their Wayback captures into `archive-2007/`. This is a digest-backed recovery of historical content, **not** a claim that all 454 replays were fetched or that each picture is new to the wiki. `archive-digest-reconciliation.json` records the distinction.
 
-447 replay requests remain unverified/pending in the archive retrieval ledger, many of which are now available as byte-identical distribution content. Wayback throttled further requests with HTTP429; restricted Yahoo-group WARC payloads returned401. Failed/throttled entries never count as downloaded or verified replays. Earlier VS6/9/10/11/12 PDFs remain missing unless independently found elsewhere; this recovery does not silently close those gaps.
+Restricted Yahoo-group WARC payloads returned 401. Earlier VS6/9/10/11/12 PDFs remain missing unless independently found elsewhere; this recovery does not silently close those gaps.
 
 ## Verification
 
