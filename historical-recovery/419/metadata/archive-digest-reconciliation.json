@@ -169,8 +169,11 @@
     "capture_timestamp": "20071211053054",
     "archive_url": "https://web.archive.org/web/20071211053054id_/http://www.swccgpc.com/cards/v10/ds/vader.gif",
     "cdx_digest": "NLYGPD7GVQQQF34FT5UJBM5EDDYN6B4R",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v10__ds__vader.gif",
+      "sha256": "4c1c0c5e5f3fbe9e85ba9c1ab2e2362dfd1080cfcd4e5085ebc532d89d256306"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v10/ds/vadersanger.gif",
@@ -188,16 +191,22 @@
     "capture_timestamp": "20071211053542",
     "archive_url": "https://web.archive.org/web/20071211053542id_/http://www.swccgpc.com/cards/v10/ds/veers.gif",
     "cdx_digest": "A2NSBYFTEI6WD66TTMEXNEVOB2JKZDVP",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v10__ds__veers.gif",
+      "sha256": "1aa20fa069a4dde3fbfda61833de459b64e8e548226fff0212ddc25b16b1c3a6"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v10/ls/chewie.gif",
     "capture_timestamp": "20071211053518",
     "archive_url": "https://web.archive.org/web/20071211053518id_/http://www.swccgpc.com/cards/v10/ls/chewie.gif",
     "cdx_digest": "PEUODZU3CUEGRKUL3WMU5KOLVFO4QKM5",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v10__ls__chewie.gif",
+      "sha256": "8a30f363bf7ff7f4efdba4b47bd5e4bb68dc624b667750348ea6c44fd5208760"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v10/ls/evacuationcontrol.gif",
@@ -237,8 +246,11 @@
     "capture_timestamp": "20071211053134",
     "archive_url": "https://web.archive.org/web/20071211053134id_/http://www.swccgpc.com/cards/v10/ls/luke.gif",
     "cdx_digest": "JZ2Q3SHQNORDHTPWC5HXJYNKNRQAZTB7",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v10__ls__luke.gif",
+      "sha256": "ba31e1b0ae7708db215e84eefab2bc327745b0f14c6db76e662aa401c9c658fc"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v10/ls/mandalorianmishap.gif",
@@ -355,8 +367,11 @@
     "capture_timestamp": "20071122135949",
     "archive_url": "https://web.archive.org/web/20071122135949id_/http://www.swccgpc.com/cards/v11/ds/ivelostartoo.gif",
     "cdx_digest": "EM47ZGJHEO3V4L2TSFDTEDYMYU4ULDSG",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v11__ds__ivelostartoo.gif",
+      "sha256": "26ae89cb8214eda8822260b999536f285ac6b217b41f990b32998dd5324819f7"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v11/ds/iwantthatship.gif",
@@ -385,8 +400,11 @@
     "capture_timestamp": "20071122140158",
     "archive_url": "https://web.archive.org/web/20071122140158id_/http://www.swccgpc.com/cards/v11/ds/lukeluuuuke.gif",
     "cdx_digest": "BBXWUBMZPFOETVFVDTECJGGC46UBGR3A",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v11__ds__lukeluuuuke.gif",
+      "sha256": "6fc0dba7440a95b219800600ab59529557e8f4877a705bf7a889563039c60a14"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v11/ds/restrictedaccess.gif",
@@ -492,8 +510,11 @@
     "capture_timestamp": "20071122135723",
     "archive_url": "https://web.archive.org/web/20071122135723id_/http://www.swccgpc.com/cards/v11/ls/letskeepalittleoptimismhere.gif",
     "cdx_digest": "DYRDQMKR7RDFMUGXKVBHZCKCJHJFVWBP",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v11__ls__letskeepalittleoptimismhere.gif",
+      "sha256": "e61f41e748b7e73678b3964db59ed70e5c63040e7b8bb5e0627dfc8a38d8d303"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v11/ls/meditation.gif",
@@ -698,8 +719,11 @@
     "capture_timestamp": "20071202115107",
     "archive_url": "https://web.archive.org/web/20071202115107id_/http://www.swccgpc.com/cards/v12/ds/daultaydofine.gif",
     "cdx_digest": "RGVNWBCBBIL6ANXA6CPACXIHO6XUMV34",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v12__ds__daultaydofine.gif",
+      "sha256": "6f816481a07f4dc8364a5729587410f2a7996cc4d5e85d2a5446587136c7694d"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v12/ds/forcedservitude.gif",
@@ -772,8 +796,11 @@
     "capture_timestamp": "20071202115427",
     "archive_url": "https://web.archive.org/web/20071202115427id_/http://www.swccgpc.com/cards/v12/ds/marajadev.gif",
     "cdx_digest": "TKKTODKNWW3I26IVILMFC4VLOQFQQCSG",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v12__ds__marajadev.gif",
+      "sha256": "0ba0e623d6b9f7d3150947e1bb3bcda70a3608740f43cfb67c60ddd5a154a232"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v12/ds/obsidian10.gif",
@@ -901,8 +928,11 @@
     "capture_timestamp": "20071202114455",
     "archive_url": "https://web.archive.org/web/20071202114455id_/http://www.swccgpc.com/cards/v12/ls/debnoli.gif",
     "cdx_digest": "RC5EKMA7PCNYYCZJG2A5M6CAI4BL436U",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v12__ls__debnoli.gif",
+      "sha256": "82732edd1c1b46b7120427698ec58745b90ab2b382a5543a657841dba8e76275"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v12/ls/diversionarytactics.gif",
@@ -920,8 +950,11 @@
     "capture_timestamp": "20071202114930",
     "archive_url": "https://web.archive.org/web/20071202114930id_/http://www.swccgpc.com/cards/v12/ls/endorewokvillage.gif",
     "cdx_digest": "5NBFQSHML7XHOKWBXRPBWMBACZX6356K",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v12__ls__endorewokvillage.gif",
+      "sha256": "b06fe40a7fad3e5de3de586aebf2d1f4ea41584d63f7b741105a53231464d330"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v12/ls/enhancedprotontorpedoes.gif",
@@ -1148,8 +1181,11 @@
     "capture_timestamp": "20071217070647",
     "archive_url": "https://web.archive.org/web/20071217070647id_/http://www.swccgpc.com/cards/v2/ds/fearwillkeeptheminline.gif",
     "cdx_digest": "FJVAFM4Z2MYOMMCP374JAWHQMZAMIPLF",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v2__ds__fearwillkeeptheminline.gif",
+      "sha256": "1e71d11caaf00daf5884dc8c1adfe69c390541135deb67e6fa9b93d4f6906724"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v2/ds/generaltagge.gif",
@@ -1167,8 +1203,11 @@
     "capture_timestamp": "20071217071337",
     "archive_url": "https://web.archive.org/web/20071217071337id_/http://www.swccgpc.com/cards/v2/ds/hanseeker.gif",
     "cdx_digest": "TXSOJSSOIOYWQ63J2OFAPNSVGSOMWZAB",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v2__ds__hanseeker.gif",
+      "sha256": "10d43b8e41c392fc0342a492484532567fcfa3f608e857fe1dcf5997345b17c5"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v2/ds/ifindyourlackoffaithdisturbing.gif",
@@ -1714,8 +1753,11 @@
     "capture_timestamp": "20071218114031",
     "archive_url": "https://web.archive.org/web/20071218114031id_/http://www.swccgpc.com/cards/v3/ds/leiaseeker.gif",
     "cdx_digest": "OZTQCIZH5E6DX7YIVCVKTEQTMFS3VCGF",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v3__ds__leiaseeker.gif",
+      "sha256": "f7d07bae3490220c995b31a7301a21cd2cf0858ee8d31aa7152d7d8c5b849582"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v3/ds/motti.gif",
@@ -1788,8 +1830,11 @@
     "capture_timestamp": "20071218112013",
     "archive_url": "https://web.archive.org/web/20071218112013id_/http://www.swccgpc.com/cards/v3/ds/tarkin.gif",
     "cdx_digest": "SKTFQ6SWXWJ3VKFCAWZEQFO4IDGTKHGJ",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v3__ds__tarkin.gif",
+      "sha256": "c4ddcab5e5bed14822204522d85c84712980ddde23b750dfb5fcb27ede913c88"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v3/ds/tentacle.gif",
@@ -1950,8 +1995,11 @@
     "capture_timestamp": "20071218112055",
     "archive_url": "https://web.archive.org/web/20071218112055id_/http://www.swccgpc.com/cards/v3/ls/leia.gif",
     "cdx_digest": "II5E7NPREZHU5N56AGUUTYODVCRY2QFY",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v3__ls__leia.gif",
+      "sha256": "8d1974f0abe8887dd0994b5a0fe52bf61b83dcae69488c85a829f31a62326299"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v3/ls/leiassportingblaster.gif",
@@ -2002,8 +2050,11 @@
     "capture_timestamp": "20071218041033",
     "archive_url": "https://web.archive.org/web/20071218041033id_/http://www.swccgpc.com/cards/v3/ls/rebeltech.gif",
     "cdx_digest": "2EOX6FNO26MSPFCWD2ERTGWUEOXIK5Q4",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v3__ls__rebeltech.gif",
+      "sha256": "7f4c6f622d7f279f1169265486ca08256e45a6f763ec429400e513b953014bcd"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v3/ls/red5.gif",
@@ -2868,8 +2919,11 @@
     "capture_timestamp": "20071207062637",
     "archive_url": "https://web.archive.org/web/20071207062637id_/http://www.swccgpc.com/cards/v5/ds/thedarkpath.gif",
     "cdx_digest": "BQUSJ5ERYN5HFRXQPIEEQ376FDSCPMEA",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v5__ds__thedarkpath.gif",
+      "sha256": "190253520216601b5ccd93d3f1d19d6d4448ee7f46a0b814a08a50dc061bf668"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v5/ds/voyeur.gif",
@@ -2909,8 +2963,11 @@
     "capture_timestamp": "20071207062846",
     "archive_url": "https://web.archive.org/web/20071207062846id_/http://www.swccgpc.com/cards/v5/ls/bronburs.gif",
     "cdx_digest": "45TNDZ52IUFEH2LLQNKWRM2YJQFEKT4B",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v5__ls__bronburs.gif",
+      "sha256": "dae97ad74a3378e8c536b7897f8379d0bba1ea6b3a49842f7f3fd4076b86441d"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v5/ls/descentintothedark.gif",
@@ -3192,8 +3249,11 @@
     "capture_timestamp": "20071127053339",
     "archive_url": "https://web.archive.org/web/20071127053339id_/http://www.swccgpc.com/cards/v6/ds/despair.gif",
     "cdx_digest": "LB6WKVLC6UZRVDO3LXKDPVCQ7JDI2CM7",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v6__ds__despair.gif",
+      "sha256": "7093021fdbccd2d197fbeea5ea5aade628d29e0235c3ad800354156c66504dd2"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v6/ds/e3po.gif",
@@ -3288,8 +3348,11 @@
     "capture_timestamp": "20071127053958",
     "archive_url": "https://web.archive.org/web/20071127053958id_/http://www.swccgpc.com/cards/v6/ds/landocalrissian.gif",
     "cdx_digest": "X6VVRETV7ATWPQW4TUBJAUIOI7KBHVA2",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v6__ds__landocalrissian.gif",
+      "sha256": "7afad9b87bfd7e291a2cdee930ca6ec26c36c5ae84691f0bcbe1a091cbe7abac"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v6/ds/levitationattack.gif",
@@ -3868,8 +3931,11 @@
     "capture_timestamp": "20071203110335",
     "archive_url": "https://web.archive.org/web/20071203110335id_/http://www.swccgpc.com/cards/v8/ds/bobafett.gif",
     "cdx_digest": "NVCJSQJITN3V3ZDFCITSTQGGPHOI7EXF",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v8__ds__bobafett.gif",
+      "sha256": "47ec99a44062330912dca874ce735af915dca61b35ea6d8f12712f77e33bd186"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v8/ds/caneadiss.gif",
@@ -3887,8 +3953,11 @@
     "capture_timestamp": "20071203105255",
     "archive_url": "https://web.archive.org/web/20071203105255id_/http://www.swccgpc.com/cards/v8/ds/combatreadiness.gif",
     "cdx_digest": "TS5VEB33ZX6EF37JV2ZTXFZYFPD6LU3J",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v8__ds__combatreadiness.gif",
+      "sha256": "7c1e284ac85d857937e7c4ddf85e6556928c8b559a8266b37d867e47a96c3a59"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v8/ds/denofthieves.gif",
@@ -4148,16 +4217,22 @@
     "capture_timestamp": "20071203105951",
     "archive_url": "https://web.archive.org/web/20071203105951id_/http://www.swccgpc.com/cards/v8/ls/carefulplanning.gif",
     "cdx_digest": "BJCB2PTJXZXWZ63CNVDRNIBD65YECEMJ",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v8__ls__carefulplanning.gif",
+      "sha256": "231cc9f4416717df3c1bd9409f0f3eade474f6e3d472344f3b1d0fe9c6fc47aa"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v8/ls/dontforgetthedroids.gif",
     "capture_timestamp": "20071203105437",
     "archive_url": "https://web.archive.org/web/20071203105437id_/http://www.swccgpc.com/cards/v8/ls/dontforgetthedroids.gif",
     "cdx_digest": "ENRXDRCFWDNKSNSE2A3C6TENN3NLH2TW",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v8__ls__dontforgetthedroids.gif",
+      "sha256": "c9421ce9d9378bc5d4503de26fd1882b469634631b769c7bfc3ea67bb4d60e8e"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v8/ls/ellorrsmadak.gif",
@@ -4417,8 +4492,11 @@
     "capture_timestamp": "20071120101422",
     "archive_url": "https://web.archive.org/web/20071120101422id_/http://www.swccgpc.com/cards/v9/ds/crossfire.gif",
     "cdx_digest": "QZ7YUVQUTMQ4SM5OLXDLBSONNBHU5ZUR",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v9__ds__crossfire.gif",
+      "sha256": "aab88412cc6d76a6f9b8e7e93158b6295e0da5ecc8031f273dc06b4a28a56a5a"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v9/ds/deadewok.gif",
@@ -4645,8 +4723,11 @@
     "capture_timestamp": "20071120101928",
     "archive_url": "https://web.archive.org/web/20071120101928id_/http://www.swccgpc.com/cards/v9/ls/chewiesatst.gif",
     "cdx_digest": "O5EZCXJHL5RDFDKHVTTMTILF7YA3DHYU",
-    "distribution_content_match": null,
-    "replay_download_verified": false
+    "distribution_content_match": {
+      "stored_path": "archive-2007/v9__ls__chewiesatst.gif",
+      "sha256": "f7c477f1b42e0f6b9cf2f110af5c1b0daf0c49fef7eb0ef46072b174e435acb9"
+    },
+    "replay_download_verified": true
   },
   {
     "source_url": "http://www.swccgpc.com/cards/v9/ls/chiefchirpa.gif",

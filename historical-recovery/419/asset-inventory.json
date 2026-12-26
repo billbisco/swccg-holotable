@@ -14173,5 +14173,140 @@
     "path": "packages/holotable-small_images_through_v17.tar.bz2",
     "bytes": 16818910,
     "sha256": "222f1b0d4f021ccc69b95bfe7b10605ad89c8dc8fa9d8ae0d954f3fbfc071288"
+  },
+  {
+    "path": "archive-2007/v10__ds__vader.gif",
+    "bytes": 89465,
+    "sha256": "4c1c0c5e5f3fbe9e85ba9c1ab2e2362dfd1080cfcd4e5085ebc532d89d256306"
+  },
+  {
+    "path": "archive-2007/v10__ds__veers.gif",
+    "bytes": 83127,
+    "sha256": "1aa20fa069a4dde3fbfda61833de459b64e8e548226fff0212ddc25b16b1c3a6"
+  },
+  {
+    "path": "archive-2007/v10__ls__chewie.gif",
+    "bytes": 122457,
+    "sha256": "8a30f363bf7ff7f4efdba4b47bd5e4bb68dc624b667750348ea6c44fd5208760"
+  },
+  {
+    "path": "archive-2007/v10__ls__luke.gif",
+    "bytes": 121898,
+    "sha256": "ba31e1b0ae7708db215e84eefab2bc327745b0f14c6db76e662aa401c9c658fc"
+  },
+  {
+    "path": "archive-2007/v11__ds__ivelostartoo.gif",
+    "bytes": 101620,
+    "sha256": "26ae89cb8214eda8822260b999536f285ac6b217b41f990b32998dd5324819f7"
+  },
+  {
+    "path": "archive-2007/v11__ds__lukeluuuuke.gif",
+    "bytes": 104142,
+    "sha256": "6fc0dba7440a95b219800600ab59529557e8f4877a705bf7a889563039c60a14"
+  },
+  {
+    "path": "archive-2007/v11__ls__letskeepalittleoptimismhere.gif",
+    "bytes": 111036,
+    "sha256": "e61f41e748b7e73678b3964db59ed70e5c63040e7b8bb5e0627dfc8a38d8d303"
+  },
+  {
+    "path": "archive-2007/v12__ds__daultaydofine.gif",
+    "bytes": 100242,
+    "sha256": "6f816481a07f4dc8364a5729587410f2a7996cc4d5e85d2a5446587136c7694d"
+  },
+  {
+    "path": "archive-2007/v12__ds__marajadev.gif",
+    "bytes": 104374,
+    "sha256": "0ba0e623d6b9f7d3150947e1bb3bcda70a3608740f43cfb67c60ddd5a154a232"
+  },
+  {
+    "path": "archive-2007/v12__ls__debnoli.gif",
+    "bytes": 105583,
+    "sha256": "82732edd1c1b46b7120427698ec58745b90ab2b382a5543a657841dba8e76275"
+  },
+  {
+    "path": "archive-2007/v12__ls__endorewokvillage.gif",
+    "bytes": 103931,
+    "sha256": "b06fe40a7fad3e5de3de586aebf2d1f4ea41584d63f7b741105a53231464d330"
+  },
+  {
+    "path": "archive-2007/v2__ds__fearwillkeeptheminline.gif",
+    "bytes": 87254,
+    "sha256": "1e71d11caaf00daf5884dc8c1adfe69c390541135deb67e6fa9b93d4f6906724"
+  },
+  {
+    "path": "archive-2007/v2__ds__hanseeker.gif",
+    "bytes": 82241,
+    "sha256": "10d43b8e41c392fc0342a492484532567fcfa3f608e857fe1dcf5997345b17c5"
+  },
+  {
+    "path": "archive-2007/v3__ds__leiaseeker.gif",
+    "bytes": 83683,
+    "sha256": "f7d07bae3490220c995b31a7301a21cd2cf0858ee8d31aa7152d7d8c5b849582"
+  },
+  {
+    "path": "archive-2007/v3__ds__tarkin.gif",
+    "bytes": 54434,
+    "sha256": "c4ddcab5e5bed14822204522d85c84712980ddde23b750dfb5fcb27ede913c88"
+  },
+  {
+    "path": "archive-2007/v3__ls__leia.gif",
+    "bytes": 116447,
+    "sha256": "8d1974f0abe8887dd0994b5a0fe52bf61b83dcae69488c85a829f31a62326299"
+  },
+  {
+    "path": "archive-2007/v3__ls__rebeltech.gif",
+    "bytes": 114309,
+    "sha256": "7f4c6f622d7f279f1169265486ca08256e45a6f763ec429400e513b953014bcd"
+  },
+  {
+    "path": "archive-2007/v5__ds__thedarkpath.gif",
+    "bytes": 65452,
+    "sha256": "190253520216601b5ccd93d3f1d19d6d4448ee7f46a0b814a08a50dc061bf668"
+  },
+  {
+    "path": "archive-2007/v5__ls__bronburs.gif",
+    "bytes": 116158,
+    "sha256": "dae97ad74a3378e8c536b7897f8379d0bba1ea6b3a49842f7f3fd4076b86441d"
+  },
+  {
+    "path": "archive-2007/v6__ds__despair.gif",
+    "bytes": 76330,
+    "sha256": "7093021fdbccd2d197fbeea5ea5aade628d29e0235c3ad800354156c66504dd2"
+  },
+  {
+    "path": "archive-2007/v6__ds__landocalrissian.gif",
+    "bytes": 78528,
+    "sha256": "7afad9b87bfd7e291a2cdee930ca6ec26c36c5ae84691f0bcbe1a091cbe7abac"
+  },
+  {
+    "path": "archive-2007/v8__ds__bobafett.gif",
+    "bytes": 83595,
+    "sha256": "47ec99a44062330912dca874ce735af915dca61b35ea6d8f12712f77e33bd186"
+  },
+  {
+    "path": "archive-2007/v8__ds__combatreadiness.gif",
+    "bytes": 106425,
+    "sha256": "7c1e284ac85d857937e7c4ddf85e6556928c8b559a8266b37d867e47a96c3a59"
+  },
+  {
+    "path": "archive-2007/v8__ls__carefulplanning.gif",
+    "bytes": 127919,
+    "sha256": "231cc9f4416717df3c1bd9409f0f3eade474f6e3d472344f3b1d0fe9c6fc47aa"
+  },
+  {
+    "path": "archive-2007/v8__ls__dontforgetthedroids.gif",
+    "bytes": 111204,
+    "sha256": "c9421ce9d9378bc5d4503de26fd1882b469634631b769c7bfc3ea67bb4d60e8e"
+  },
+  {
+    "path": "archive-2007/v9__ds__crossfire.gif",
+    "bytes": 101066,
+    "sha256": "aab88412cc6d76a6f9b8e7e93158b6295e0da5ecc8031f273dc06b4a28a56a5a"
+  },
+  {
+    "path": "archive-2007/v9__ls__chewiesatst.gif",
+    "bytes": 129736,
+    "sha256": "f7c477f1b42e0f6b9cf2f110af5c1b0daf0c49fef7eb0ef46072b174e435acb9"
   }
 ]
